@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Espaço reservado para foto">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1f6"/>
+      <stop offset="1" stop-color="#dfe4ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p)"/>
+  <g fill="none" stroke="#9aa6b8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+    <rect x="255" y="200" width="290" height="200" rx="18"/>
+    <circle cx="330" cy="265" r="22"/>
+    <path d="M270 370l80-78 60 58 50-44 70 64"/>
+  </g>
+  <text x="400" y="470" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="26" fill="#6b7686">Adicione uma foto aqui</text>
+</svg>

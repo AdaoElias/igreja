@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adaoelias.github.io/igreja/sitemap.xml
